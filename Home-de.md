@@ -14,6 +14,14 @@
 Types & Fields QuickNav gehört zur QuickNav-Serie von deckerweb. Seine Toolbar-Links öffnen vorhandene Verwaltungsseiten. Funktionen, Daten und Berechtigungen bleiben in der Verantwortung der Provider.
 
 
+## Featured Highlights
+
+- **Ein Menü für deine Feld- und Inhaltstypen-Werkzeuge.** Feldgruppen, Inhaltstyp-Definitionen, Taxonomien und verfügbare Einstellungen direkt aus der WordPress-Toolbar erreichen.
+- **Passt sich deiner Website an.** Erkennt aktive Provider und verfügbare Funktionen – auch bei mehreren kompatiblen Systemen auf derselben Website.
+- **Für Kunden gezielt steuerbar.** Den gesamten QuickNav-Eintrag für ausgewählte Rollen oder einzelne Benutzer ausblenden.
+- **Definitionen und Inhalte klar getrennt.** Die Verwaltungsnavigation bleibt übersichtlich. Inhaltslisten lassen sich bei Bedarf separat einschalten.
+- **So viel Navigation, wie du brauchst.** Provider und einzelne Menüziele wählen; die Frontend-Toolbar optional hinzunehmen.
+
 ## Auf einen Blick
 
 - Navigation für ACF Free/Pro, Meta Box mit verfügbaren Erweiterungen, JetEngine, ACPT Free/Pro und Pods.
