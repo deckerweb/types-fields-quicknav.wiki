@@ -6,7 +6,7 @@
 
 1. Einen unterstützten Provider und Types & Fields QuickNav aktivieren.
 2. **Einstellungen → Types & Fields QuickNav** öffnen. Der Toolbar-Link heißt **QuickNav Einstellungen**.
-3. Über die Sprunglinks zu Provider und Navigation, Add-ons oder Allgemein wechseln.
+3. Den passenden Einstellungs-Tab Provider und Navigation, Add-ons oder Allgemein öffnen. Vor dem Wechsel speichern; andere Bereiche bleiben erhalten.
 4. Provider und einzelne Ziele auswählen und speichern.
 
 Die Status-Blase „Aktiv“ beschreibt das erkannte Plugin. Die Verfügbarkeit beschreibt zugängliche Navigationsziele. Ein Plugin kann aktiv sein, ohne ein zugängliches Ziel bereitzustellen. Mögliche Gründe sind fehlende Module, fehlende Verwaltungsseiten oder unzureichende Berechtigungen. Gespeicherte Einstellungen bleiben erhalten, wenn ein Modul vorübergehend fehlt.
@@ -33,6 +33,40 @@ Diese Sperren betreffen nur die Navigation dieses Plugins. Sie entziehen keine P
 
 Standardmäßig bleiben Einstellungen erhalten. Wer die QuickNav-Option dieser Website löschen möchte, aktiviert vor der Deinstallation die ausdrückliche Löschoption. Provider-Daten und Inhalte werden niemals gelöscht. Für gemeinsame Daten der deckerweb Library gelten deren eigene Einstellungen.
 
-## Website-Zustand: kompakte Diagnose
+## Einstellungen in übersichtlichen Tabs
 
-Unter Werkzeuge → Website-Zustand → Bericht zeigt Types & Fields QuickNav eine kompakte Zusammenfassung: Version, erkannte Provider, eingeschaltete Provider und Add-ons, Frontend-Navigation, Inhaltslisten sowie eingerichtete Rollen- und Benutzersperren als Ja/Nein. Keine Rollennamen, Benutzernamen oder Benutzer-IDs werden ausgegeben. Der Abschnitt erzeugt keine Gesundheitswarnungen und ist nur mit der WordPress-Berechtigung für den Website-Zustand zugänglich.
+Wechsle zwischen Provider und Navigation, Add-ons und Allgemein. Jeder Tab hat eine eigene URL und funktioniert ohne JavaScript; nur der gerade gespeicherte Bereich wird geändert.
+
+## Toolbar-Icons
+
+Lokale Lucide-Icons kennzeichnen das Hauptmenü, Provider, Inhaltslisten und QuickNav-Einstellungen. Die Textbeschriftungen bleiben vollständig erhalten; die Symbole sind dekorativ.
+
+## Komfort und Ressourcen
+
+Unter **Allgemein** trennen Karten Toolbar-Anzeige, Inhaltslisten, Rollen-/Benutzersperren und Daten. Für das Haupt-Icon stehen 20 lokale Lucide-Symbole bereit; die Provider verwenden unterschiedliche Layout-Symbole. Der Hauptpunkt hat genau einmal 6 px Abstand zum Text.
+
+**Ressourcen-Links für Integrationen anzeigen** ist zunächst aus. Eingeschaltet erscheinen offizielle Dokumentation, gesonderte Entwickler-Referenzen und verifizierte YouTube-Kanäle, soweit vorhanden, pro Integration in einer nativen abgesetzten Toolbar-Gruppe. Links öffnen mit Hinweis in einem neuen Tab. Ohne eigenständige Dokumentation dient die WordPress.org-Plugin-Seite als Rückfallziel. Ressourcen folgen Provider-, Add-on- und Berechtigungsregeln; sie erzeugen keinen eigenständigen leeren Provider-Zweig. Das Plugin lädt keine externen Dokumente oder Videos vorab.
+
+Bei **Inhaltslisten** gilt: Häkchen = anzeigen. Erst die Funktion einschalten, dann gewünschte Listen auswählen. Alte Ausblendungen werden übernommen. Nach dem Speichern bleiben neue Inhaltstypen zunächst abgewählt; Auswahlen für vorübergehend inaktive Inhaltstypen bleiben gespeichert. Filter und „Angezeigte auswählen/abwählen“ betreffen nur sichtbare Treffer. Ohne JavaScript funktionieren die einzelnen Häkchen weiterhin.
+
+Ausgeschaltete Hauptschalter erhalten Unterauswahlen. Die dezente Hinterlegung kennzeichnet die ruhenden Einstellungen; sie bleiben bearbeitbar. Provider-Zähler trennen verfügbare ausgewählte Ziele von gespeicherten, derzeit nicht verfügbaren Auswahlen. Add-ons werden separat behandelt. Nur nachweisbare Berechtigungsfehler heißen „Keine Berechtigung“; bei nicht registrierten Menüs bleibt die Ursache bewusst offen.
+
+Ein Tabwechsel mit ungespeicherten Änderungen fragt nach. Beim Schließen/Neuladen verwendet der Browser seine eigene Warnung; deren Wortlaut und Anzeige hängen vom Browser ab. Beim Speichern erscheint keine solche Warnung. Ohne JavaScript bitte vor jedem Wechsel speichern.
+
+## Eigene Hauptbeschriftung
+
+Unter Allgemein → Toolbar-Anzeige lässt sich die Beschriftung des Hauptpunkts pro Website ändern. Das Feld leer lassen und speichern, um die übersetzte Standardbeschriftung wiederherzustellen. Die Auswahl des Haupt-Icons bleibt davon unabhängig.
+
+## Ansichten
+
+![Settings tabs](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/settings-de.png)
+
+Getrennte Tabs für Provider, Add-ons und allgemeine Einstellungen.
+
+![Add-ons](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/addons-de.png)
+
+Add-ons und ihre QuickNav-Anzeige werden getrennt dargestellt.
+
+![General settings](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/general-de.png)
+
+Die Sperren gelten für die gesamte QuickNav-Toolbar-Navigation dieser Website.

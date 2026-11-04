@@ -33,3 +33,17 @@ Each extension has its own switch, off by default. No general compatibility clai
 ## Limits
 
 Providers remain responsible for licenses, data, editors and dependencies. Testing QuickNav navigation does not certify payment flows, maps, migrations or every vendor editor. Future menu changes may require adapter updates. ACF and Secure Custom Fields share APIs and should not be loaded together.
+
+## Custom Post Type UI (CPT UI)
+
+CPT UI provides post type and taxonomy definitions, a registered-types overview and tools. Links require the active plugin, a registered native menu and sufficient permission. CPT UI has no field-group entry. Content lists remain a separate opt-in branch. Verified: CPT UI Free1.19.3; Pro is not verified.
+
+## JetEngine administration
+
+In addition to field groups, post types, taxonomies and options pages, individual switches control Listings/Components, Relations, Forms and Query Builder. Settings and modules come last; existing resources remain in their secondary group below. Destinations require an actually registered admin menu and sufficient native permission. Forms means the optional JetEngine Forms module, not the separate JetFormBuilder plugin. Listing and form definitions are not duplicated under Content lists.
+
+![JetEngine navigation](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/jetengine-en.png)
+
+![CPT UI navigation](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/toolbar-en.png)
+
+CPT UI definitions and tools remain separate from content lists.

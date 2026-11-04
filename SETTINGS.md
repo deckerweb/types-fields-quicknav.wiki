@@ -6,7 +6,7 @@
 
 1. Activate a supported provider and Types & Fields QuickNav.
 2. Open **Settings → Types & Fields QuickNav**. The toolbar shortcut is **QuickNav Settings**.
-3. Use the jump links for Providers and navigation, Add-ons and General.
+3. Open the Providers and navigation, Add-ons or General settings tab. Save each tab before switching; other sections remain unchanged.
 4. Choose providers and individual destinations, then save.
 
 An active badge describes the detected plugin runtime. Availability describes accessible navigation destinations. A plugin can be active without an accessible destination. Missing modules, absent administration screens or insufficient permissions can cause this. Saved preferences remain available when a module returns.
@@ -33,6 +33,40 @@ These exclusions only affect this plugin's navigation. They do not revoke provid
 
 Settings are preserved by default. Enable the explicit deletion option before uninstalling if you want this website's QuickNav option removed. Provider data and content are never deleted. Shared deckerweb Library data follows the Library's separate settings.
 
-## Site Health: compact diagnostics
+## Settings in focused tabs
 
-Tools → Site Health → Info includes a compact Types & Fields QuickNav summary: version, detected providers, enabled provider and add-on switches, frontend navigation, content lists, and whether role or user exclusions are configured. No role names, usernames or user IDs are included. The section adds no health warnings and requires the native WordPress Site Health permission.
+Switch between Providers and navigation, Add-ons and General. Each tab has its own URL and works without JavaScript; saving changes only that section.
+
+## Toolbar icons
+
+Local Lucide icons identify the main entry, providers, content lists and QuickNav settings. Text labels remain complete; the symbols are decorative.
+
+## Convenience and resources
+
+**General** uses separate cards for toolbar display, content lists, role/user exclusions and uninstall data. Choose from 20 local Lucide symbols for the main entry; providers use different layout symbols. The main icon has exactly one 6 px text gap.
+
+**Show resource links for integrations** starts off. When enabled, official documentation, separate developer references and verified YouTube channels appear where available, in one native secondary toolbar group per integration. Links announce a new tab. A WordPress.org plugin page is the fallback when no independent documentation is available. Resources follow provider/add-on switches and permission checks; they do not create an otherwise empty provider branch. No external document or video is prefetched.
+
+For **Content lists**, checked means shown. Enable the feature, then select the lists to display. Legacy exclusions are converted. After saving, new types stay unselected and choices for temporarily inactive types are retained. Filtering and Select shown/Clear shown affect visible matches only. Individual native checkboxes still work without JavaScript.
+
+Master switches retain their subchoices. A quiet background identifies resting settings; controls stay editable. Provider counts distinguish selected available targets from retained unavailable choices. Add-ons remain separate. Only established capability failures say No permission; an absent registered menu has an intentionally broader explanation.
+
+Changing tabs with unsaved edits asks for confirmation. Closing/reloading uses the browser's own warning; wording and display depend on browser policy. Saving does not trigger the warning. Without JavaScript, save before changing pages.
+
+## Custom main label
+
+Under General → Toolbar display, change the main entry label for this website. Leave the field empty and save to restore the translated default. The main icon choice is independent.
+
+## Screenshots
+
+![Settings tabs](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/settings-en.png)
+
+Separate tabs for providers, add-ons and general settings.
+
+![Add-ons](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/addons-en.png)
+
+Add-on activity and QuickNav visibility are shown separately.
+
+![General settings](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/general-en.png)
+
+Exclusions apply to the entire QuickNav toolbar navigation on this website.

@@ -32,6 +32,14 @@ Frontend navigation is off by default. When enabled, it includes verified defini
 
 Settings are retained by default. Each website may opt in to deleting its own QuickNav settings on uninstall. Provider content and data are never removed. Shared Library cleanup follows its own settings and last-host rules.
 
+### Can I choose the toolbar icon?
+
+Yes. General offers 20 local Lucide symbols. The default remains Layers. Provider icons are distinct and text labels remain accessible. You can also rename the main toolbar entry; leave the label empty to restore its translated default.
+
+### How do content list checkboxes work?
+
+Enable content navigation, then check the lists you want to show. Existing exclusions are converted without changing the current selection. New types stay unselected after saving. Switching the feature off retains your choices.
+
 ## Setup and compatibility
 
 ### Can I use several providers?
@@ -86,5 +94,15 @@ See [Data and privacy](DATA) and [Settings](SETTINGS).
 
 ### What QuickNav data does Site Health show?
 
-Tools → Site Health → Info includes a compact Types & Fields QuickNav summary: version, detected providers, enabled provider and add-on switches, frontend navigation, content lists, and whether role or user exclusions are configured. No role names, usernames or user IDs are included. The section adds no health warnings and requires the native WordPress Site Health permission.
+Switch between Providers and navigation, Add-ons and General. Each tab has its own URL and works without JavaScript; saving changes only that section.
 
+
+## Tabs and CPT UI
+
+### Why does CPT UI have no field-group link?
+
+CPT UI manages post types and taxonomies. Field groups belong to a field provider such as ACF or Meta Box. Both families can be active together.
+
+### Does saving preserve the other tabs?
+
+Yes. Each save changes only the selected section. Save your edits before switching to another tab.

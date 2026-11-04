@@ -1,5 +1,17 @@
 # Changelog
 
+### 1.1.0 · 2026-11-04
+
+- **New:** Navigation for Custom Post Type UI definitions, registered types and tools.
+- **Improved:** Separate settings tabs preserve the other sections when saving.
+- **Improved:** Local Lucide icons make the main toolbar entries easier to recognize.
+- **Misc:** Updated the bundled Library and GitHub updater.
+- **New:** Choose from 20 main toolbar icons and enable grouped official integration resources.
+- **Improved:** Clear General cards, positive content selection, filtered bulk selection, availability counts and an unsaved-changes warning. Existing choices are retained.
+- **New:** Customize the main toolbar label per website; an empty value restores the translated default.
+- **Fixed:** Display all Lucide rectangle shapes correctly in the WordPress toolbar and give the General heading more space.
+- **New:** JetEngine navigation now includes Listings/Components, Relations, Forms and Query Builder when available, with settings last.
+
 ### 1.0.1 · 2026-10-22
 
 - **Improved:** Updated the bundled Library and GitHub updater for shared installations.

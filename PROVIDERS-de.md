@@ -33,3 +33,17 @@ Jede Erweiterung hat einen eigenen, standardmäßig ausgeschalteten Schalter. Ke
 ## Grenzen
 
 Provider bleiben für Lizenzen, Daten, Editor-Funktionen und Abhängigkeiten zuständig. Die Prüfung der QuickNav-Navigation bescheinigt keine vollständige Funktion von Zahlungsabläufen, Karten, Migrationen oder sämtlichen Hersteller-Editoren. Unbekannte zukünftige Menüänderungen können Adapter-Anpassungen erfordern. ACF und Secure Custom Fields teilen APIs und sollten nicht gleichzeitig geladen werden.
+
+## Custom Post Type UI (CPT UI)
+
+CPT UI bietet Definitionen von Inhaltstypen und Taxonomien, eine Übersicht der registrierten Typen und Werkzeuge. Diese Verwaltungsziele erscheinen nur bei aktiver Erweiterung, registriertem Menü und ausreichender Berechtigung. CPT UI erzeugt keinen Feldgruppen-Eintrag. Inhaltslisten bleiben ein separater optionaler Zweig. Geprüft: CPT UI Free1.19.3; Pro ist nicht geprüft.
+
+## JetEngine-Verwaltungsbereiche
+
+Zusätzlich zu Feldgruppen, Inhaltstypen, Taxonomien und Optionsseiten gibt es einzeln schaltbare Links zu Listings/Komponenten, Beziehungen, Formularen und dem Query Builder. Einstellungen und Module stehen zuletzt, die vorhandenen Ressourcen bleiben darunter abgesetzt. Ziele erscheinen nur bei tatsächlich registriertem Admin-Menü und ausreichender nativer Berechtigung. Formulare meint das optionale JetEngine-Forms-Modul, nicht das eigenständige JetFormBuilder-Plugin. Listings und Formulardefinitionen erscheinen nicht zusätzlich unter Inhaltslisten.
+
+![JetEngine navigation](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/jetengine-de.png)
+
+![CPT UI navigation](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/toolbar-de.png)
+
+CPT UI: Definitionen und Werkzeuge bleiben von Inhaltslisten getrennt.

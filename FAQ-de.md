@@ -32,6 +32,14 @@ Die Frontend-Navigation ist zunächst ausgeschaltet. Nach Aktivierung zeigt sie 
 
 Einstellungen bleiben standardmäßig erhalten. Jede Website kann ihre eigenen QuickNav-Einstellungen bei der Deinstallation ausdrücklich löschen lassen. Inhalte und Daten der Provider werden nicht entfernt. Gemeinsame Library-Daten folgen den eigenen Einstellungen und Letzt-Host-Regeln.
 
+### Kann ich das Toolbar-Icon auswählen?
+
+Ja. Unter Allgemein stehen 20 lokale Lucide-Symbole zur Auswahl. Layers bleibt der Standard. Provider haben unterschiedliche Icons; die Textbeschriftungen bleiben erhalten. Auch die Beschriftung des Hauptpunkts ist anpassbar; ein leeres Feld stellt den übersetzten Standard wieder her.
+
+### Wie funktionieren die Häkchen bei Inhaltslisten?
+
+Inhaltslisten aktivieren und die gewünschten Listen auswählen. Ein Häkchen bedeutet anzeigen. Bisherige Ausschlüsse werden ohne Änderung der aktuellen Auswahl übernommen. Neue Typen bleiben nach dem Speichern abgewählt. Beim Ausschalten der Funktion bleibt die Auswahl erhalten.
+
 ## Einrichtung und Kompatibilität
 
 ### Kann ich mehrere Provider nutzen?
@@ -86,5 +94,15 @@ Unter [Daten und Datenschutz](DATA-de) und [Einstellungen](SETTINGS-de).
 
 ### Welche QuickNav-Daten zeigt der Website-Zustand?
 
-Unter Werkzeuge → Website-Zustand → Bericht zeigt Types & Fields QuickNav eine kompakte Zusammenfassung: Version, erkannte Provider, eingeschaltete Provider und Add-ons, Frontend-Navigation, Inhaltslisten sowie eingerichtete Rollen- und Benutzersperren als Ja/Nein. Keine Rollennamen, Benutzernamen oder Benutzer-IDs werden ausgegeben. Der Abschnitt erzeugt keine Gesundheitswarnungen und ist nur mit der WordPress-Berechtigung für den Website-Zustand zugänglich.
+Wechsle zwischen Provider und Navigation, Add-ons und Allgemein. Jeder Tab hat eine eigene URL und funktioniert ohne JavaScript; nur der gerade gespeicherte Bereich wird geändert.
 
+
+## Tabs und CPT UI
+
+### Warum sehe ich in CPT UI keine Feldgruppen?
+
+CPT UI verwaltet Inhaltstypen und Taxonomien. Feldgruppen gehören zu einem Felder-Provider wie ACF oder Meta Box. Beide Familien können gleichzeitig aktiv sein.
+
+### Bleiben andere Tabs beim Speichern erhalten?
+
+Ja. Jeder Speichervorgang ändert nur den ausgewählten Bereich. Speichere deine Änderungen vor dem Wechsel in einen anderen Tab.
