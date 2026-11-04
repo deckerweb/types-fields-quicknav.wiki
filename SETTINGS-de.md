@@ -11,17 +11,29 @@
 
 Die Status-Blase „Aktiv“ beschreibt das erkannte Plugin. Die Verfügbarkeit beschreibt zugängliche Navigationsziele. Ein Plugin kann aktiv sein, ohne ein zugängliches Ziel bereitzustellen. Mögliche Gründe sind fehlende Module, fehlende Verwaltungsseiten oder unzureichende Berechtigungen. Gespeicherte Einstellungen bleiben erhalten, wenn ein Modul vorübergehend fehlt.
 
+![Provider und Navigation in den Einstellungs-Tabs.](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/settings-de.png)
+
+Provider und Navigation in den Einstellungs-Tabs.
+
 ## Provider-Karten und Add-ons
 
 Der Provider-Schalter steuert den jeweiligen Toolbar-Zweig. Unter „Menüpunkte“ lassen sich einzelne Ziele wählen. Nicht verfügbare Ziele erzeugen keine ungültigen Links.
 
 Der eigene Add-on-Bereich zeigt den zugehörigen Provider und den Status jeder Erweiterung. Die ausgewählten ACF-Add-ons sind standardmäßig ausgeschaltet. Ihre Links setzen den Add-on-Schalter, den Provider-Schalter, einen aktiven kompatiblen Provider und ausreichende Berechtigungen voraus. Die Schalter aktivieren oder konfigurieren die Erweiterung selbst nicht.
 
+![Add-ons und ihre Toolbar-Anzeige separat steuern.](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/addons-de.png)
+
+Add-ons und ihre Toolbar-Anzeige separat steuern.
+
 ## Allgemein
 
 Die Frontend-Toolbar-Navigation ist standardmäßig ausgeschaltet. Ziele aus registrierten Admin-Menüs stehen im Verwaltungsbereich zur Verfügung; im Frontend erscheinen geprüfte Definitions-Inhaltstypen und optionale Inhaltslisten.
 
 Inhaltslisten sind ein eigener, standardmäßig ausgeschalteter Bereich. Sie öffnen Inhalte registrierter eigener Inhaltstypen statt ihrer Provider-Definitionen. Interne Definitions-Inhaltstypen werden ausgeschlossen.
+
+![Allgemeine Einstellungen für Toolbar, Inhaltslisten und Zugriff.](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/general-de.png)
+
+Allgemeine Einstellungen für Toolbar, Inhaltslisten und Zugriff.
 
 ## Rollen oder einzelne Benutzer ausschließen
 
@@ -56,17 +68,3 @@ Ein Tabwechsel mit ungespeicherten Änderungen fragt nach. Beim Schließen/Neula
 ## Eigene Hauptbeschriftung
 
 Unter Allgemein → Toolbar-Anzeige lässt sich die Beschriftung des Hauptpunkts pro Website ändern. Das Feld leer lassen und speichern, um die übersetzte Standardbeschriftung wiederherzustellen. Die Auswahl des Haupt-Icons bleibt davon unabhängig.
-
-## Ansichten
-
-![Settings tabs](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/settings-de.png)
-
-Getrennte Tabs für Provider, Add-ons und allgemeine Einstellungen.
-
-![Add-ons](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/addons-de.png)
-
-Add-ons und ihre QuickNav-Anzeige werden getrennt dargestellt.
-
-![General settings](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/general-de.png)
-
-Die Sperren gelten für die gesamte QuickNav-Toolbar-Navigation dieser Website.

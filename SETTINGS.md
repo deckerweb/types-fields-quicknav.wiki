@@ -11,17 +11,29 @@
 
 An active badge describes the detected plugin runtime. Availability describes accessible navigation destinations. A plugin can be active without an accessible destination. Missing modules, absent administration screens or insufficient permissions can cause this. Saved preferences remain available when a module returns.
 
+![Providers and navigation in the settings tabs.](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/settings-en.png)
+
+Providers and navigation in the settings tabs.
+
 ## Provider cards and add-ons
 
 Provider switches control the corresponding toolbar branch. Expand menu items to choose destinations. Unavailable items do not create broken links.
 
 The separate Add-ons section shows the parent provider and each add-on's status. Selected ACF add-ons are off by default. Their links require the add-on switch, the parent-provider switch, an active compatible provider and sufficient permissions. These switches do not activate or configure the add-on itself.
 
+![Control add-ons and their toolbar visibility separately.](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/addons-en.png)
+
+Control add-ons and their toolbar visibility separately.
+
 ## General
 
 Frontend toolbar navigation is off by default. Registered administration-menu destinations are available in the administration area; the frontend includes verified definition post types and optional content lists.
 
 Content lists are a separate opt-in, off by default. They open entries of registered custom post types rather than provider definitions. Internal definition types are excluded.
+
+![General settings for the toolbar, content lists and access.](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/general-en.png)
+
+General settings for the toolbar, content lists and access.
 
 ## Exclude roles or users
 
@@ -56,17 +68,3 @@ Changing tabs with unsaved edits asks for confirmation. Closing/reloading uses t
 ## Custom main label
 
 Under General → Toolbar display, change the main entry label for this website. Leave the field empty and save to restore the translated default. The main icon choice is independent.
-
-## Screenshots
-
-![Settings tabs](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/settings-en.png)
-
-Separate tabs for providers, add-ons and general settings.
-
-![Add-ons](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/addons-en.png)
-
-Add-on activity and QuickNav visibility are shown separately.
-
-![General settings](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/general-en.png)
-
-Exclusions apply to the entire QuickNav toolbar navigation on this website.

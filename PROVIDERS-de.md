@@ -18,6 +18,22 @@ Alle Ziele setzen aktive Funktionen und ausreichende native Berechtigungen vorau
 
 Free, Lite, All-in-One und Einzelmodule werden anhand ihrer tatsächlichen Funktionen behandelt. Ein erkanntes Paket schaltet keine pauschalen Premium-Links frei. Offizielle Meta-Box-Erweiterungen ohne eigene relevante Verwaltungsseite erhalten keinen künstlichen Toolbar-Eintrag. Template-Verwaltung erscheint nur bei vorhandener Oberfläche.
 
+## JetEngine-Verwaltungsbereiche
+
+Zusätzlich zu Feldgruppen, Inhaltstypen, Taxonomien und Optionsseiten gibt es einzeln schaltbare Links zu Listings/Komponenten, Beziehungen, Formularen und dem Query Builder. Einstellungen und Module stehen zuletzt, die vorhandenen Ressourcen bleiben darunter abgesetzt. Ziele erscheinen nur bei tatsächlich registriertem Admin-Menü und ausreichender nativer Berechtigung. Formulare meint das optionale JetEngine-Forms-Modul, nicht das eigenständige JetFormBuilder-Plugin. Listings und Formulardefinitionen erscheinen nicht zusätzlich unter Inhaltslisten.
+
+![JetEngine: verfügbare Verwaltungsbereiche und getrennte Ressourcen.](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/jetengine-de.png)
+
+JetEngine: verfügbare Verwaltungsbereiche und getrennte Ressourcen.
+
+## Custom Post Type UI (CPT UI)
+
+CPT UI bietet Definitionen von Inhaltstypen und Taxonomien, eine Übersicht der registrierten Typen und Werkzeuge. Diese Verwaltungsziele erscheinen nur bei aktiver Erweiterung, registriertem Menü und ausreichender Berechtigung. CPT UI erzeugt keinen Feldgruppen-Eintrag. Inhaltslisten bleiben ein separater optionaler Zweig. Geprüft: CPT UI Free1.19.3; Pro ist nicht geprüft.
+
+![CPT UI: Definitionen und Werkzeuge getrennt von Inhaltslisten.](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/toolbar-de.png)
+
+CPT UI: Definitionen und Werkzeuge getrennt von Inhaltslisten.
+
 ## Toolset
 
 Toolset ist die Suite; Types selbst verwaltet bereits Inhaltstypen und Felder. QuickNav fasst die verfügbaren Suite-Module in einem Zweig zusammen. Views und Blocks werden als alternative Laufzeitvarianten behandelt. Maps und WooCommerce Blocks können Tabs der Toolset-Einstellungen sein. Forms Commerce registriert seine Seite bedingt. QuickNav prüft die zugehörigen Laufzeitmerkmale und Berechtigungen. Das alte Paket Layouts Migration 1.0 enthält mit PHP 8 unvereinbare Twig-Syntax; sein Link wird deshalb auf der benötigten PHP-Version nicht angeboten.
@@ -33,17 +49,3 @@ Jede Erweiterung hat einen eigenen, standardmäßig ausgeschalteten Schalter. Ke
 ## Grenzen
 
 Provider bleiben für Lizenzen, Daten, Editor-Funktionen und Abhängigkeiten zuständig. Die Prüfung der QuickNav-Navigation bescheinigt keine vollständige Funktion von Zahlungsabläufen, Karten, Migrationen oder sämtlichen Hersteller-Editoren. Unbekannte zukünftige Menüänderungen können Adapter-Anpassungen erfordern. ACF und Secure Custom Fields teilen APIs und sollten nicht gleichzeitig geladen werden.
-
-## Custom Post Type UI (CPT UI)
-
-CPT UI bietet Definitionen von Inhaltstypen und Taxonomien, eine Übersicht der registrierten Typen und Werkzeuge. Diese Verwaltungsziele erscheinen nur bei aktiver Erweiterung, registriertem Menü und ausreichender Berechtigung. CPT UI erzeugt keinen Feldgruppen-Eintrag. Inhaltslisten bleiben ein separater optionaler Zweig. Geprüft: CPT UI Free1.19.3; Pro ist nicht geprüft.
-
-## JetEngine-Verwaltungsbereiche
-
-Zusätzlich zu Feldgruppen, Inhaltstypen, Taxonomien und Optionsseiten gibt es einzeln schaltbare Links zu Listings/Komponenten, Beziehungen, Formularen und dem Query Builder. Einstellungen und Module stehen zuletzt, die vorhandenen Ressourcen bleiben darunter abgesetzt. Ziele erscheinen nur bei tatsächlich registriertem Admin-Menü und ausreichender nativer Berechtigung. Formulare meint das optionale JetEngine-Forms-Modul, nicht das eigenständige JetFormBuilder-Plugin. Listings und Formulardefinitionen erscheinen nicht zusätzlich unter Inhaltslisten.
-
-![JetEngine navigation](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/jetengine-de.png)
-
-![CPT UI navigation](https://raw.githubusercontent.com/wiki/deckerweb/types-fields-quicknav/screenshots/toolbar-de.png)
-
-CPT UI: Definitionen und Werkzeuge bleiben von Inhaltslisten getrennt.
