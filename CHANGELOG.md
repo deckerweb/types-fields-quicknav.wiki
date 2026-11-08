@@ -1,5 +1,9 @@
 # Changelog
 
+### 1.1.1 · 2026-11-09
+
+- **Fixed:** Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
+
 ### 1.1.0 · 2026-11-04
 
 - **New:** Navigation for Custom Post Type UI definitions, registered types and tools.
